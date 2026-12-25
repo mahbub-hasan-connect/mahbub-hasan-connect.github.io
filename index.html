@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Mahbub Hasan, software and AI/ML engineer</title>
+<meta name="description" content="Mahbub Hasan is a Computer Science and Engineering (CSE) student who builds web apps with C#, ASP.NET Core and React, and Bangla NLP tools in Python, alongside computer vision research.">
+<meta property="og:title" content="Mahbub Hasan, software and AI/ML engineer">
+<meta property="og:description" content="Web apps with C#, ASP.NET Core and React, Bangla NLP tools in Python, and computer vision research. Available now for internships.">
+<meta property="og:type" content="website">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%233f6487'/%3E%3Cpath d='M9 22V10l7 8 7-8v12' fill='none' stroke='%23fff' stroke-width='2.6'/%3E%3C/svg%3E">
+<script>{const r=document.documentElement;let m;try{m=localStorage.getItem('mode')}catch{}if(m)r.dataset.mode=m;if((m||r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark')r.classList.add('is-dark')}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#projects">Skip to projects</a>
+<header>
+  <a class="home" href="#top">Mahbub Hasan</a>
+  <nav aria-label="Main"><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#research">Research</a><a href="#education">Education</a><a href="#contact">Contact</a></nav>
+  <button type="button" id="mode" aria-label="Switch to dark mode">
+    <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.500 10.500z"/></svg>
+    <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2.500v2M12 19.500v2M2.500 12h2M19.500 12h2M5.300 5.300l1.400 1.400M17.300 17.300l1.400 1.400M5.300 18.700l1.400-1.400M17.300 6.700l1.400-1.400"/></svg>
+  </button>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="badge">Available for internships now</p>
+    <h1>Mahbub Hasan</h1>
+    <p class="lead">I build web apps with C#, ASP.NET Core and React, and Bangla NLP tools in Python, alongside computer vision research.</p>
+    <p class="soft">Recent work: a live job tracker backed by 160+ tests, a Bangla Q&amp;A app that answers with 97% accuracy, and two first-author computer vision papers under review.</p>
+    <p class="actions"><a class="btn" href="#contact">Contact me</a><a class="btn line" href="https://github.com/mahbub-hasan-connect">GitHub</a><a class="btn line" href="https://www.linkedin.com/in/mahbub-hasan-connect/">LinkedIn</a></p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <dl>
+      <div><dt>Backend</dt><dd>C#, ASP.NET Core, EF Core, SQL Server, FastAPI, REST, JWT</dd></div>
+      <div><dt>Frontend</dt><dd>React, TypeScript, JavaScript, MUI, Vite</dd></div>
+      <div><dt>Machine learning</dt><dd>Python, PyTorch, TensorFlow/Keras, scikit-learn, ONNX</dd></div>
+      <div><dt>Computer vision</dt><dd>CNNs, vision transformers, DINOv2, MobileNet, EfficientNet, ResNet</dd></div>
+      <div><dt>NLP and LLMs</dt><dd>RAG, FAISS, BM25, OCR, Hugging Face Transformers, BanglaBERT</dd></div>
+      <div><dt>Practices</dt><dd>Clean Architecture, xUnit, pytest, Docker, GitHub Actions</dd></div>
+      <div><dt>Languages</dt><dd>English (B2), Bangla (native)</dd></div>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <article>
+      <div class="text">
+        <h3>ApplyTrack</h3>
+        <p>A job application tracker that shows what to do today: follow-ups, interviews, deadlines and offers.</p>
+        <p class="result">162 automated tests, 39 of them on a real SQL Server.</p>
+        <p class="soft">C#, ASP.NET Core, EF Core, SQL Server, React, TypeScript</p>
+        <p class="links"><a href="https://applytrack.runasp.net">Live site</a><a href="https://github.com/mahbub-hasan-connect/ApplyTrack">Code</a></p>
+        <details><summary>How I built it</summary><h4>Approach</h4><p>A layered .NET 10 API with 50+ endpoints keeps the business rules apart from the database. On top sit a status board with undo, an interview calendar, side-by-side offers and Excel export.</p><h4>Privacy</h4><p>Every query is limited to the signed-in user. Integration tests use two accounts to check that nobody can open another person’s data.</p><h4>Limits</h4><p>It can’t reset a forgotten password by email yet, and reminders only show inside the app.</p></details>
+      </div>
+      <figure><img src="img/applytrack-dashboard.webp" width="1500" height="938" alt="ApplyTrack dashboard with totals, a to-do list and a chart of applications per week"><figcaption>Dashboard with made-up data</figcaption></figure>
+    </article>
+    <article>
+      <div class="text">
+        <h3>InternLink</h3>
+        <p>Connects students with recruiters, from job posting to application to hiring decision.</p>
+        <p class="result">Ranks applicants by how many of the job’s required skills they list.</p>
+        <p class="soft">C#, ASP.NET Core, EF Core, SQL Server, React</p>
+        <p class="links"><a href="https://github.com/mahbub-hasan-connect/internlink-backend">API code</a><a href="https://github.com/mahbub-hasan-connect/internlink-frontend">Web app code</a></p>
+        <details><summary>How I built it</summary><h4>Approach</h4><p>Students, recruiters and admins each get their own pages, and the API checks the role on every protected request. Recruiters post jobs, move applicants through each stage and export them to CSV.</p><h4>Match score</h4><p>A simple rule, not machine learning: matching skills divided by required skills. It also lists the matching and missing skills.</p><h4>Limits</h4><p>A university Software Engineering project that runs locally only, with no automated tests yet. “JS” and “JavaScript” still count as different skills.</p></details>
+      </div>
+      <figure><img src="img/internlink-applicants.webp" width="1504" height="941" loading="lazy" alt="InternLink applicants page, with two applicants sorted by skill match score"><figcaption>A recruiter’s applicant list with demo data</figcaption></figure>
+    </article>
+    <article>
+      <div class="text">
+        <h3>Bangla-English Document Q&amp;A</h3>
+        <p>Ask a question about a Bangla or English PDF and get an answer that names the file and page.</p>
+        <p class="result">97% answer accuracy: 28 of 29 answerable questions on 15 real public notices.</p>
+        <p class="soft">Python, FastAPI, FAISS, Gemini API, Docker</p>
+        <p class="links"><a href="https://bangla-doc-qa.onrender.com">Live demo</a><a href="https://github.com/mahbub-hasan-connect/bangla-doc-qa">Code</a></p>
+        <details><summary>How I built it</summary><h4>Problem</h4><p>Notices and circulars are long, often scanned, and hard to search in Bangla. Many people also type Bangla in English letters.</p><h4>Approach</h4><p>Keyword and vector search run together, scanned pages are read with OCR, and Bangla typed in English letters is rewritten before searching. Python’s usual word matching splits বাংলাদেশ into ব, ল, দ and শ, so I wrote a tokenizer that keeps Bangla words whole.</p><h4>Limits</h4><p>Vector search alone did about as well as the combined search, and 32 questions are too few to show a difference. Next is a larger set of real notices.</p></details>
+      </div>
+      <figure><div class="panel chat"><p class="q" lang="bn">ইন্টার্নশিপের জন্য ন্যূনতম সিজিপিএ কত?</p><div class="a"><p lang="bn">ইন্টার্নশিপের জন্য ন্যূনতম সিজিপিএ ২.৭৫ [1]।</p><p class="soft">[1] internship_policy_en.pdf, page 1</p></div></div><figcaption>A Bangla question answered from an English sample PDF</figcaption></figure>
+    </article>
+    <article>
+      <div class="text">
+        <h3>Bangla Sentiment Classifier</h3>
+        <p>Labels a Bangla social media comment as positive, negative or neutral.</p>
+        <p class="result">71.4% accuracy and 0.675 macro-F1, against 64.1% and 0.618 for a simple model.</p>
+        <p class="soft">Python, PyTorch, Transformers, scikit-learn, ONNX Runtime</p>
+        <p class="links"><a href="https://bangla-sentiment-analysis-i5ks.onrender.com">Live demo</a><a href="https://github.com/mahbub-hasan-connect/bangla-sentiment-analysis">Code</a></p>
+        <details><summary>How I built it</summary><h4>Approach</h4><p>I fine-tuned two BanglaBERT models and compared them with a simple one, scoring each finished model on the test set once. The live demo runs the small BanglaBERT, because the full one is eight times bigger.</p><h4>Data</h4><p>28% of the test comments were also in the training file. I removed those copies from training so the test stayed fair.</p><h4>Limits</h4><p>Neutral comments are the hardest: the best model finds 43% of them. It was right 83% of the time when it claimed 90% or more.</p></details>
+      </div>
+      <figure><div class="panel" id="bars"></div><figcaption>Macro-F1 on 1,586 test comments. It gives all three labels equal weight.</figcaption></figure>
+    </article>
+    <article>
+      <div class="text">
+        <h3>MessMate</h3>
+        <p>Meals, shopping and bills for a shared flat in Bangladesh, in place of the paper khata.</p>
+        <p class="result">220+ automated test cases, including zero meals and rounding.</p>
+        <p class="soft">C#, ASP.NET Core, EF Core, SQL Server, React, TypeScript</p>
+        <p class="links"><a href="https://github.com/mahbub-hasan-connect/MessMate">Code</a></p>
+        <details><summary>How I built it</summary><h4>Problem</h4><p>In a mess, one member counts meals and shopping memos by hand. At month end it takes hours, memos get lost and people argue.</p><h4>Approach</h4><p>Members record meals and shopping, and the manager approves. The app works out the meal rate and each member’s balance, logs every change, and locks a month once it is closed.</p><h4>Limits</h4><p>It isn’t online yet. Tests against a real database and a better phone layout are next.</p></details>
+      </div>
+      <figure><img src="img/messmate-dashboard.webp" width="1500" height="781" loading="lazy" alt="MessMate dashboard with the meal rate, total meals, expense and each member’s balance"><figcaption>Meal dashboard with demo data</figcaption></figure>
+    </article>
+    <article>
+      <div class="text">
+        <h3>LineUp Four</h3>
+        <p>A Connect Four game against the computer or a friend. It works offline and installs like an app.</p>
+        <p class="result">The computer looks up to 5 moves ahead, using minimax with alpha-beta pruning.</p>
+        <p class="soft">JavaScript, HTML, CSS, Web Workers, with no libraries</p>
+        <p class="links"><a href="https://mahbub-hasan-connect.github.io/lineup-four/">Play it</a><a href="https://github.com/mahbub-hasan-connect/lineup-four">Code</a></p>
+        <details><summary>How I built it</summary><h4>Approach</h4><p>The search runs in a Web Worker, so the page stays smooth while the computer thinks. There are four ways to score a position and three difficulty levels.</p><h4>Testing</h4><p>I first wrote the AI in Python. Tests check that the JavaScript version picks the same best moves on 504 positions.</p><h4>Result</h4><p>In 300 games per scoring method at 5 moves ahead, the combined method won most often: 191 wins, 94 losses and 15 draws.</p></details>
+      </div>
+      <figure><img src="img/lineup-four.webp" width="1280" height="800" loading="lazy" alt="LineUp Four board partway through a game, with a scoreboard beside it"><figcaption>A game on the hard level</figcaption></figure>
+    </article>
+    <p class="soft note">The two AI demos run on a free server and can take a minute or two to wake up.</p>
+  </section>
+
+  <section id="research">
+    <h2>Research</h2>
+    <div class="papers">
+      <div>
+        <h3>Facial Expression Recognition</h3>
+        <p class="soft">Undergraduate thesis. First author, under review.</p>
+        <p class="result">A better training recipe raised macro-F1 from 0.670 to 0.769 at the same model size.</p>
+        <p>I compared that recipe with add-on modules for MobileNetV2, and no module gave a significant gain. I checked for duplicates between training and test images, and tested results over three random seeds.</p>
+        <p class="soft tools">TensorFlow, Keras, MobileNetV2</p>
+      </div>
+      <div>
+        <h3>Brain Tumor MRI Classification</h3>
+        <p class="soft">Research paper. First author, under review.</p>
+        <p class="result">Macro-F1 of 92–98% on public data fell to 60–83% on two Bangladeshi hospital datasets.</p>
+        <p>I compared nine classifier heads on frozen DINOv2 and RAD-DINO features. I also found and removed near-copies of the public data, which were over half of the hospital images.</p>
+        <p class="soft tools">PyTorch, DINOv2, RAD-DINO</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <h3>BSc in Computer Science and Engineering, IUBAT</h3>
+    <p>International University of Business Agriculture and Technology, Dhaka. CGPA 3.7 out of 4.00.</p>
+    <p>Internship semester from January to April 2027, with results due in May 2027.</p>
+    <p class="soft course">Coursework in Software Engineering, System Analysis and Design, Object-Oriented Programming, Database Management, Artificial Intelligence and Machine Learning.</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Hiring for a junior role or an internship? I’d love to hear from you.</p>
+    <dl class="contact">
+      <div><dt>Email</dt><dd><a href="mailto:mahbub.hasan.connect@gmail.com">mahbub.hasan.connect@gmail.com</a><button type="button" class="copy" data-copy="mahbub.hasan.connect@gmail.com" aria-label="Copy email address" title="Copy email address"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sheets"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5.500 15A1.500 1.500 0 0 1 4 13.500v-7A2.500 2.500 0 0 1 6.500 4h7A1.500 1.500 0 0 1 15 5.500"/></g><path class="tick" d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/mahbub-hasan-connect/">linkedin.com/in/mahbub-hasan-connect</a><button type="button" class="copy" data-copy="https://www.linkedin.com/in/mahbub-hasan-connect/" aria-label="Copy LinkedIn link" title="Copy LinkedIn link"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sheets"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5.500 15A1.500 1.500 0 0 1 4 13.500v-7A2.500 2.500 0 0 1 6.500 4h7A1.500 1.500 0 0 1 15 5.500"/></g><path class="tick" d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></dd></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/8801356815018">+880 1356-815018</a><button type="button" class="copy" data-copy="+8801356815018" aria-label="Copy WhatsApp number" title="Copy WhatsApp number"><svg viewBox="0 0 24 24" aria-hidden="true"><g class="sheets"><rect x="9" y="9" width="11" height="11" rx="2.5"/><path d="M5.500 15A1.500 1.500 0 0 1 4 13.500v-7A2.500 2.500 0 0 1 6.500 4h7A1.500 1.500 0 0 1 15 5.500"/></g><path class="tick" d="M5 12.500l4.500 4.500L19 7.500"/></svg></button></dd></div>
+    </dl>
+    <p id="copied" class="hidden" role="status"></p>
+  </section>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
