@@ -117,7 +117,28 @@ body{position:relative;isolation:isolate}
 :root:not(.is-dark) body::before{background:linear-gradient(#e6eef6,#fafbfc00)}
 :root:not(.is-dark) body::after{background:radial-gradient(circle,#3f648759 1.1px,#0000 1.6px) 0 0/22px 22px;
   -webkit-mask-image:radial-gradient(ellipse 48% 78% at 100% 22%,#000,#0000);mask-image:radial-gradient(ellipse 48% 78% at 100% 22%,#000,#0000)}
-:root:not(.is-dark) .btn.line,:root:not(.is-dark) #mode{background:#fff}
+:root:not(.is-dark) .btn.line{background:#fff}
 :root:not(.is-dark){--ok-bg:#dfeee5}
 :root:not(.is-dark) body::after{top:84px;height:600px}
 @media(max-width:1000px){:root:not(.is-dark) body::after{display:none}}
+
+/* The navbar stays at the top with no visible box. It repeats the page background, which stays still
+   while the content scrolls, and its lower edge fades out, so text dissolves before it reaches the menu. */
+:root{--page:linear-gradient(var(--bg),var(--bg))}
+:root:not(.is-dark){--page:linear-gradient(#e6eef6,#fafbfc)}
+:root:not(.is-dark) body::before{position:fixed;height:100lvh;background:var(--page)}
+html{scroll-padding-top:84px}
+header{position:sticky;top:0;z-index:5;padding-block:12px}
+header::before{content:"";position:absolute;inset:0 calc(50% - 50vw) -14px;z-index:-1;pointer-events:none;background:var(--page) 0 0/100% 100lvh no-repeat;-webkit-mask-image:linear-gradient(#000 calc(100% - 22px),#0000);mask-image:linear-gradient(#000 calc(100% - 22px),#0000)}
+.skip:focus{z-index:6}
+@media(max-width:660px){
+  html{scroll-padding-top:100px}
+  header{padding-block:4px 0}
+}
+
+/* The toggle is a plain icon. The clickable area is 44px. */
+header #mode{position:relative;width:22px;height:22px;padding:0;border:0;border-radius:4px;background:none}
+header #mode::after{content:"";position:absolute;inset:-11px}
+#mode svg{display:block;width:22px;stroke-width:1.8}
+#mode .sun,.is-dark #mode .moon{display:none}
+.is-dark #mode .sun{display:block}
