@@ -125,13 +125,14 @@ body{position:relative;isolation:isolate}
 /* The navbar stays at the top. It is solid and repeats the page background, which stays still while the
    content scrolls, so it shows no box. A faint line under it appears once the page is scrolled:
    main::before covers the line at the top of the page and scrolls away with the content. */
-:root{--page:linear-gradient(var(--bg),var(--bg));--rule:#343a41}
-:root:not(.is-dark){--page:linear-gradient(#e6eef6,#fafbfc);--rule:#cbd7e2}
+:root{--page:linear-gradient(var(--bg),var(--bg));--page-top:var(--bg);--rule:#343a41}
+:root:not(.is-dark){--page:linear-gradient(#e6eef6,#fafbfc);--page-top:#e6eef6;--rule:#cbd7e2}
 :root:not(.is-dark) body::before{position:fixed;height:100lvh;background:var(--page)}
 html{scroll-padding-top:84px}
 header{position:sticky;top:0;z-index:5;padding-block:12px}
 header::before,header::after,main::before{content:"";position:absolute;inset-inline:calc(50% - 50vw);pointer-events:none}
-header::before{inset-block:0;z-index:-1;background:var(--page) 0 0/100% 100lvh no-repeat}
+/* Starts 24px above the screen, or some display scales show a sliver of content over the bar */
+header::before{inset-block:-24px 0;z-index:-1;background:var(--page) 0 24px/100% 100lvh no-repeat var(--page-top)}
 header::after{top:100%;height:1px;background:var(--rule)}
 main{position:relative}
 main::before{top:0;height:1px;z-index:6;background:var(--page) fixed}
