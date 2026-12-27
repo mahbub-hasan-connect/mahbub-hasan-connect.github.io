@@ -21,7 +21,9 @@ p{max-width:60ch}
 .tools{margin-top:12px}
 .badge{display:inline-flex;align-items:center;gap:9px;margin-bottom:18px;padding:5px 15px 3px 13px;border-radius:99px;background:var(--ok-bg);color:var(--ok);font-size:15px;font-weight:500}
 .badge::before{content:"";width:8px;height:8px;margin-top:-2px;border-radius:50%;background:var(--dot)}
+#education p{max-width:72ch;text-wrap:balance}
 .course{margin-top:16px}
+.keep{white-space:nowrap}
 section{padding-block:clamp(44px,6vw,72px);border-top:1px solid var(--line)}
 .hero{border:0;padding-block:clamp(48px,9vw,112px)}
 
